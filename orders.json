@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T10:43:15.125358+00:00",
+  "lastUpdated": "2026-12-12T03:51:34.109932+00:00",
   "trackedEans": [
     "5430004400110",
     "5430004400141",
@@ -7,6 +7,27 @@
     "5430004400080"
   ],
   "orders": [
+    {
+      "orderId": "C000MW2MRC",
+      "orderPlacedDateTime": "2026-12-11T20:44:12+01:00",
+      "shipmentDateTime": "2026-12-12T00:18:59+01:00",
+      "customerName": "van der Heijden",
+      "city": "Utrecht",
+      "countryCode": "NL",
+      "items": [
+        {
+          "orderItemId": "BFC0002050396109",
+          "ean": "5430004400141",
+          "title": "Olivivo - Badmat - Antislip - 80x50cm - Absorberende Badmat - Douchemat - Toiletmat - Rood",
+          "quantity": 2,
+          "unitPrice": 21.38,
+          "status": "",
+          "fulfilment": "FBB",
+          "latestDelivery": "2026-12-12"
+        }
+      ],
+      "totalAmount": 42.76
+    },
     {
       "orderId": "C000MFT6RF",
       "orderPlacedDateTime": "2026-12-06T17:26:28+01:00",
