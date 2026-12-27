@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T03:08:30.343246+00:00",
+  "lastUpdated": "2026-12-27T10:48:25.184053+00:00",
   "trackedEans": [
     "5430004400110",
     "5430004400141",
@@ -7,6 +7,27 @@
     "5430004400080"
   ],
   "orders": [
+    {
+      "orderId": "C000NXF88C",
+      "orderPlacedDateTime": "2026-12-26T20:40:53+01:00",
+      "shipmentDateTime": "2026-12-27T10:42:25+01:00",
+      "customerName": "van Hazendonk",
+      "city": "OSS",
+      "countryCode": "NL",
+      "items": [
+        {
+          "orderItemId": "BFC0002061555771",
+          "ean": "5430004400158",
+          "title": "Olivivo - Badmat - Beige - 50x80cm - Wasbaar - Antislip - Douche Mat - WC Mat - Badkamer Mat - Badmat Antislip - Badkamer Accessoires - Douchemat - Badmatten",
+          "quantity": 1,
+          "unitPrice": 17.95,
+          "status": "",
+          "fulfilment": "FBB",
+          "latestDelivery": "2026-12-28"
+        }
+      ],
+      "totalAmount": 17.95
+    },
     {
       "orderId": "C000NR8W9J",
       "orderPlacedDateTime": "2026-12-23T13:58:15+01:00",
